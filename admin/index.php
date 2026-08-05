@@ -2,13 +2,6 @@
 //header
 require_once('./partial/header.php');
 require_once('./config/db.php');
-
-// session_start();
-// if (isset($_SESSION["login"]) && $_SESSION["login"] === "false") {
-//     header("Location: login.php");
-//     exit();
-
-// }
 ?>
 
 <body id="page-top">
